@@ -35,6 +35,16 @@ $valId     = $esEdicion ? (int)$producto->getId() : 0;
     <input class="form-control" name="precio" type="number" step="0.01" min="0" required
            value="<?= htmlspecialchars($valPrecio) ?>">
   </div>
+   <div class="mb-3">
+    <label class="form-label">Stock</label>
+    <input type="number" name="stock" class="form-control <?= isset($errores['stock']) ? 'is-invalid' : '' ?>" min="0">
+    <div class="invalid-feedback"><?= $errores['stock'] ?? '' ?></div>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Descripción</label>
+    <textarea name="descripcion" class="form-control <?= isset($errores['descripcion']) ? 'is-invalid' : '' ?>" rows="3"></textarea>
+    <div class="invalid-feedback"><?= $errores['descripcion'] ?? '' ?></div>
+  </div>
 
   <div class="d-flex gap-2">
     <button class="btn btn-primary" type="submit"><?= $esEdicion ? 'Guardar cambios' : 'Crear producto' ?></button>

@@ -27,7 +27,7 @@ function semillaProductosDatos(bool $reset = false): int
     $afectadas = 0;
 
     $productos = [
-        ['producto' => 'Pan de Camas',                   'precio' => 1.20],
+        ['producto' => 'Pan de Camas',                   'precio' => 1.20, 'stock' => 50, 'descripcion' => 'Delicioso pan artesanal de Camas.'],
         ['producto' => 'Aceitunas aliñadas de Camas',    'precio' => 2.50],
         ['producto' => 'Tortas de aceite',               'precio' => 3.00],
         ['producto' => 'Aceite Virgen Extra “Aljarafe”', 'precio' => 6.80],
